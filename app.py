@@ -61,12 +61,13 @@ Example if you're in a mood\n
 📋Note : 
 1. Application doesn't store any lyric which you generated 
 2. Everytime generates a new lyrics, you cannot expect the previous/same lyrics again.
+3. To generate lyrics click the button "I wanna see magic!!🤩"
 
 ''')
 
 
 
-if st.button("I want to see magic!!", type = "secondary",icon_position= 'right',icon = '😁'):
+if st.button("I wanna see magic!!", type = "secondary",icon_position= 'right',icon = '🤩'):
     
 
     st.write("Let me capture your emotion , Your lyrics are on the way!! 🎶🎶")
