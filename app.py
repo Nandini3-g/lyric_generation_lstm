@@ -51,7 +51,7 @@ with open("tokenizer.pkl", "rb") as f:
 # 3. Restore total_words (needed for padding)
 total_words = len(tokenizer.word_index) + 1
 
-if st.button("help me", type = "primary",icon_position= 'right',icon = '😎'):
+if st.button("Help Me", type = "primary",icon_position= 'right',icon = '😎'):
     st.write('''Application can generate only English language!
 Example if you're in a mood\n
 😊 Happy : Today feels like magic
