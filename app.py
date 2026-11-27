@@ -62,6 +62,7 @@ Example if you're in a mood\n
 1. Application doesn't store any lyric which you generated 
 2. Everytime generates a new lyrics, you cannot expect the previous/same lyrics again.
 3. To generate lyrics click the button "I wanna see magic!!🤩"
+4. Give atleast 5-6 words for better lyrics
 
 ''')
 
