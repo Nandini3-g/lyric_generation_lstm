@@ -54,15 +54,15 @@ total_words = len(tokenizer.word_index) + 1
 if st.button("Help Me", type = "primary",icon_position= 'right',icon = '😎'):
     st.write('''Application can generate only English language!
 Example if you're in a mood\n
-😊 Happy : Today feels like magic
-\n💔 Sad   : Sometimes silence hurts more than goodbye
-\n😡 Angry : You broke promises like they meant nothing
+😊 Happy   - Yeah, we’re running on joy, never looking back
+\n💔 Sad   - Sometimes silence hurts more than goodbye
+\n😡 Angry - You broke promises like they meant nothing
 
 📋Note : 
 1. Application doesn't store any lyric which you generated 
 2. Everytime generates a new lyrics, you cannot expect the previous/same lyrics again.
-3. To generate lyrics click the button "I wanna see magic!!🤩"
-4. Give atleast 5-6 words for better lyrics
+3. Give atleast 5-6 words for better lyrics
+4. To generate lyrics click the button "I wanna see magic!!🤩"
 
 ''')
 
